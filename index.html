@@ -1,0 +1,52 @@
+<!-- Сохраните как index.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Умный Тренажер 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="fonts.googleapis.com" rel="stylesheet">
+</head>
+<body class="theme-default" id="body-theme">
+
+    <div id="app">
+        <div id="category-screen" class="screen card">
+            <h1 class="main-title">Направление</h1>
+            <div class="menu-grid">
+                <button class="nav-btn" onclick="selectCategory('math')">🔢 Математика</button>
+                <button class="nav-btn" onclick="selectCategory('puzzle')">🧩 Головоломка</button>
+                <button class="nav-btn" onclick="selectCategory('letters')">🔤 Развивалка</button>
+            </div>
+        </div>
+
+        <div id="age-screen" class="screen card hidden">
+            <h2>Ваш возраст</h2>
+            <div class="age-grid" id="age-buttons"></div>
+        </div>
+
+        <div id="game-screen" class="screen card hidden">
+            <div class="game-header">
+                <div class="level-badge">Уровень <span id="level-num">1</span>/50</div>
+                <button class="btn-exit" onclick="location.reload()">✖</button>
+            </div>
+            
+            <div id="task-container">
+                <div id="task-text">Загрузка...</div>
+                <div id="visual-area"></div> 
+                
+                <!-- Контейнер для вариантов ответов (для головоломок) -->
+                <div id="options-container" class="options-grid hidden"></div>
+
+                <!-- Поле ввода (для математики и развивалки) -->
+                <div id="input-area" class="input-wrapper">
+                    <input type="text" id="answer-input" autocomplete="off" placeholder="Ответ...">
+                    <button id="submit-btn" onclick="checkAnswer()">ОК</button>
+                </div>
+            </div>
+            <div id="feedback"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

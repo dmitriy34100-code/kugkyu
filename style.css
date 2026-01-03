@@ -1,0 +1,119 @@
+/* --- БАЗОВЫЕ СТИЛИ --- */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Сетки кнопок */
+.menu-grid, .age-grid, .options-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Сетка для вариантов ответов (2 колонки) */
+.options-grid {
+    grid-template-columns: 1fr 1fr;
+}
+
+/* Стили кнопок */
+button, .option-btn {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover, .option-btn:hover {
+    background-color: #0056b3;
+}
+
+.option-btn {
+    background-color: #fff;
+    color: #007bff;
+    border: 1px solid #007bff;
+}
+
+.option-btn:hover {
+    background-color: #e9ecef;
+}
+
+/* Игровые элементы */
+#visual-area {
+    font-size: 2em;
+    margin: 20px 0;
+}
+
+.level-badge {
+    background-color: #28a745;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.input-wrapper {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+#feedback {
+    margin-top: 15px;
+    font-weight: bold;
+    min-height: 1.2em; /* Ensure space for feedback */
+}
+
+.btn-exit {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 5px 10px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-exit:hover {
+    background-color: #c82333;
+}
+
+/* Адаптивность для телефонов */
+@media (max-width: 600px) {
+    .options-grid {
+        grid-template-columns: 1fr;
+    }
+}
